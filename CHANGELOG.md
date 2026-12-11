@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.1.2](https://github.com/ChristopheCVB/strapi-plugin-generic-custom-fields/compare/v2.1.1...v2.1.2) (2026-12-11)
+
+
+### Bug Fixes
+
+* **deps:** bump the internal group across 1 directory with 3 updates ([#297](https://github.com/ChristopheCVB/strapi-plugin-generic-custom-fields/issues/297)) ([3e74a81](https://github.com/ChristopheCVB/strapi-plugin-generic-custom-fields/commit/3e74a81cde19a0c31d1ae89e659ead93bfba36a0))
+
 ## [2.1.1](https://github.com/ChristopheCVB/strapi-plugin-generic-custom-fields/compare/v2.1.0...v2.1.1) (2026-11-16)
 
 
