@@ -1,5 +1,14 @@
 # Changelog
 
+## [2.1.2](https://github.com/ChristopheCVB/strapi-plugin-generic-custom-fields/compare/v2.1.1...v2.1.2) (2026-12-19)
+
+
+### Bug Fixes
+
+* **deps:** bump @iconify/json from 2.2.566 to 2.2.567 in the internal group ([#302](https://github.com/ChristopheCVB/strapi-plugin-generic-custom-fields/issues/302)) ([26a5b97](https://github.com/ChristopheCVB/strapi-plugin-generic-custom-fields/commit/26a5b97808d677a53abe106395a6912a8c371b77))
+* **deps:** bump the internal group across 1 directory with 3 updates ([#297](https://github.com/ChristopheCVB/strapi-plugin-generic-custom-fields/issues/297)) ([3e74a81](https://github.com/ChristopheCVB/strapi-plugin-generic-custom-fields/commit/3e74a81cde19a0c31d1ae89e659ead93bfba36a0))
+* **deps:** bump the strapi group across 1 directory with 6 updates ([#298](https://github.com/ChristopheCVB/strapi-plugin-generic-custom-fields/issues/298)) ([4692e39](https://github.com/ChristopheCVB/strapi-plugin-generic-custom-fields/commit/4692e394c37fbe2d141f7e3d4447b3311cf5294e))
+
 ## [2.1.1](https://github.com/ChristopheCVB/strapi-plugin-generic-custom-fields/compare/v2.1.0...v2.1.1) (2026-11-16)
 
 
