@@ -1,2 +1,5 @@
-[tools]
-node = { version = "22", postinstall = "corepack enable" }
+[settings]
+idiomatic_version_file_enable_tools = ["node"]
+
+[settings.node]
+corepack = true

@@ -1,22 +1,35 @@
 name: Setup
 description: Install mise tools and project dependencies
 
+inputs:
+  cache:
+    description: Cache mise tools and the pnpm store
+    default: 'true'
+
 runs:
   using: composite
   steps:
     - name: Setup mise
       uses: jdx/mise-action@v5
+      with:
+        cache: ${{ inputs.cache }}
+        cache_key: "{{default}}-${{ hashFiles('package.json') }}"
 
-    - name: Enable Corepack and resolve versions
+    - name: Enable Corepack
+      shell: bash
+      run: corepack enable
+
+    - name: Resolve pnpm store cache inputs
+      if: inputs.cache == 'true'
       id: tools
       shell: bash
       run: |
-        corepack enable
         echo "node=$(node --version)" >> "$GITHUB_OUTPUT"
         echo "pnpm=$(pnpm --version)" >> "$GITHUB_OUTPUT"
         echo "store=$(pnpm store path --silent)" >> "$GITHUB_OUTPUT"
 
     - name: Cache pnpm store
+      if: inputs.cache == 'true'
       uses: actions/cache@v6
       with:
         path: ${{ steps.tools.outputs.store }}

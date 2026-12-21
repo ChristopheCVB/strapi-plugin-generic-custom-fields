@@ -63,29 +63,34 @@ jobs:
       - name: Test admin
         run: pnpm test --run --project admin
 
-  build:
+  package-and-playground:
     needs: [typecheck, lint, test-server, test-admin]
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v7
-      - uses: ./.github/actions/setup
-      - name: Build
-        run: pnpm build
-      - name: Verify
-        run: pnpm verify
-
-  playground:
-    needs: setup
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
       - uses: actions/checkout@v7
       - uses: ./.github/actions/setup
-      - name: Build playground and plugin
-        run: pnpm playground:build
+      - name: Build
+        run: pnpm build
+      - name: Verify plugin
+        run: pnpm verify
+      - name: Build playground
+        run: pnpm --dir playground build
       - name: Type check playground
         run: pnpm --dir playground typecheck
       - name: Test playground field sources
         run: pnpm test --run --project playground
       - name: Boot and check playground
         run: pnpm playground:smoke
+
+  validate:
+    if: ${{ always() }}
+    needs: [setup, typecheck, lint, test-server, test-admin, package-and-playground]
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check CI job results
+        env:
+          CI_RESULTS: ${{ toJSON(needs) }}
+        run: |
+          jq -r 'to_entries[] | "\(.key) \(.value.result)"' <<< "$CI_RESULTS"
+          jq -e 'all(.[]; .result == "success")' <<< "$CI_RESULTS" > /dev/null

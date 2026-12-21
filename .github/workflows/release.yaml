@@ -20,18 +20,10 @@ jobs:
       - name: Checkout 🛎️
         uses: actions/checkout@v7
 
-      - name: Setup pnpm ✨
-        uses: pnpm/action-setup@v6
-
-      - name: Use Node ✨
-        uses: actions/setup-node@v7
+      - name: Set up tools and dependencies ✨
+        uses: ./.github/actions/setup
         with:
-          node-version-file: package.json
-          registry-url: https://registry.npmjs.org
-          cache: pnpm
-
-      - name: Install dependencies 📦️
-        run: pnpm install --frozen-lockfile
+          cache: 'false'
 
       - name: Build 🔨
         run: pnpm build
@@ -40,4 +32,4 @@ jobs:
         run: pnpm verify
 
       - name: Publish to NPM 📦️
-        run: pnpm publish --access public --no-git-checks
+        run: pnpm publish --access public --no-git-checks --registry https://registry.npmjs.org
