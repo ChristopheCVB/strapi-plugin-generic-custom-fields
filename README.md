@@ -91,7 +91,7 @@ mise install
 pnpm install --frozen-lockfile
 ```
 
-Mise installs Node 22 and enables Corepack, which selects the pnpm version declared in `package.json`.
+Mise reads the Node version from `devEngines.runtime` in `package.json` and enables Corepack to use the pinned pnpm version.
 
 ### Local playground
 
