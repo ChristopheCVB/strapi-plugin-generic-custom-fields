@@ -93,6 +93,8 @@ pnpm install --frozen-lockfile
 
 Mise reads the Node version from `devEngines.runtime` in `package.json` and enables Corepack to use the pinned pnpm version.
 
+The repository pins Node 22.24.0 for development and CI. In this lockfile, Strapi 5.66.0 pulls in Undici 8.13.0 through `@strapi/core`. Undici requires Node 22.19.0 or later. When installing the published plugin, use a Node version that also satisfies your application's resolved Strapi dependencies.
+
 ### Local playground
 
 The repository includes a private Strapi app in [`playground/`](playground/README.md), sharing the root install and lockfile. It uses the local plugin, SQLite, and offline Iconify data. See its README for the one-time `.env` setup, then run:

@@ -1,6 +1,6 @@
 # Plugin playground
 
-A local Strapi 5.62.0 app consuming the plugin through a pnpm workspace link. Install dependencies once from the repository root using the pinned pnpm version. No Docker or external API is required.
+A local Strapi app consuming the plugin through a pnpm workspace link. Install dependencies once from the repository root using the pinned Node and pnpm versions. No Docker or external API is required.
 
 ## First launch
 
