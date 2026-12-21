@@ -255,8 +255,8 @@ importers:
   playground:
     dependencies:
       '@iconify/json':
-        specifier: 2.2.567
-        version: 2.2.567
+        specifier: 2.2.569
+        version: 2.2.569
       '@iconify/utils':
         specifier: ^3.1.7
         version: 3.1.8
@@ -1303,8 +1303,8 @@ packages:
     resolution: {integrity: sha512-bV0Tgo9K4hfPCek+aMAn81RppFKv2ySDQeMoSZuvTASywNTnVJCArCZE2FWqpvIatKu7VMRLWlR1EazvVhDyhQ==}
     engines: {node: '>=18.18'}
 
-  '@iconify/json@2.2.567':
-    resolution: {integrity: sha512-ALv+6wVJ/aBPDTuJladb4iqkY6GE7v6PypNrK8ULx3YygU48/yAb+f2LfNB01vh5iCdffELXjsYSqdz3OODTCg==}
+  '@iconify/json@2.2.569':
+    resolution: {integrity: sha512-1D24JubrWUIYHcMNuG+VVF7P/FIrhXTMR4wKWHjeBuSAWCjEtmDQTTXFL0IyOfIrIZvkwat7czu+1Egr83T/XQ==}
 
   '@iconify/types@2.0.0':
     resolution: {integrity: sha512-+wluvCrRhXrhyOmRDJ3q8mux9JkKy5SJ/v8ol2tu4FVjyYvtEzkc/3pK15ET6RKg4b4w4BmTk1+gsCUhf21Ykg==}
@@ -9111,7 +9111,7 @@ snapshots:
 
   '@humanwhocodes/retry@0.4.3': {}
 
-  '@iconify/json@2.2.567':
+  '@iconify/json@2.2.569':
     dependencies:
       '@iconify/types': 2.0.0
       pathe: 2.0.3
