@@ -48,3 +48,17 @@ Vitest's default projects are `server` (`tests/server/**/*.test.ts`, Node), `adm
 ## Commit & Pull Request Guidelines
 
 Use Conventional Commits, following history: `fix(admin): ...`, `fix(ci): ...`, or `chore(deps-dev): ...`. Keep commits focused. Target `main`; describe the problem, resulting behavior, and validation performed. Link related issues when applicable and include screenshots for visible UI changes. Before requesting review, run both typechecks, lint, tests, build, and verify; these mirror PR CI. Server and admin tests run in separate required jobs. The admin job caches Playwright browsers by runner OS, architecture, and resolved Playwright version, and always installs Chromium system dependencies. Coverage is local only.
+
+## Agent skills
+
+### Issue tracker
+
+Issues and specs live in GitHub Issues for `ChristopheCVB/strapi-plugin-generic-custom-fields`. See `docs/agents/issue-tracker.md`.
+
+### Triage labels
+
+Use the five default triage labels. See `docs/agents/triage-labels.md`.
+
+### Domain docs
+
+This repository uses a single domain context. See `docs/agents/domain.md`.
