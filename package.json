@@ -114,12 +114,12 @@
     "styled-components": "^6.0.0"
   },
   "engines": {
-    "node": ">=22.22.1"
+    "node": ">=22.0.0"
   },
   "devEngines": {
     "runtime": {
       "name": "node",
-      "version": ">=22.22.1 <23",
+      "version": "22.24.0",
       "onFail": "warn"
     }
   },
