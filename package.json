@@ -116,5 +116,5 @@
   "engines": {
     "node": ">=22.22.1"
   },
-  "packageManager": "pnpm@12.18.0"
+  "packageManager": "pnpm@12.30.1"
 }
