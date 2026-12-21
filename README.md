@@ -126,4 +126,6 @@ Chromium runs headless by default. Use `pnpm test --project admin --browser.head
 
 `pnpm test:coverage` generates combined server and admin coverage in `coverage/`, with text, JSON, and HTML reports. Tests and test helpers are excluded; no minimum coverage threshold is enforced.
 
-Pull requests and releases share CI: setup, parallel typecheck/lint/server-test/admin-test/playground jobs, then build and verify. Only the admin job installs Chromium and its system dependencies. It caches Playwright browsers by runner OS, architecture, and the installed Playwright version; system dependencies are installed on each fresh runner, including cache hits. Coverage remains a local command. The release job installs dependencies, builds, verifies, and publishes as before. Manual releases must target a tag.
+Pull requests and releases share CI. After setup, typecheck, lint, server tests, and admin tests run in parallel. Once they pass, one job builds and verifies the plugin and uses that build for the playground checks. The `ci / validate` check requires every job to pass.
+
+Only the admin job installs Chromium and its system dependencies. It caches Playwright browsers by runner OS, architecture, and the installed Playwright version. System dependencies are installed on each fresh runner, including cache hits. Coverage remains a local command. After CI passes, the release job installs dependencies, builds, verifies, and publishes. Manual releases must target a tag.
