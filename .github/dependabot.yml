@@ -18,6 +18,19 @@ updates:
       prefix-development: "chore"
       include: "scope"
 
+    # Upgrade these majors together with the Strapi version used by the playground.
+    ignore:
+      - dependency-name: "typescript"
+        update-types: ["version-update:semver-major"]
+      - dependency-name: "react"
+        update-types: ["version-update:semver-major"]
+      - dependency-name: "react-dom"
+        update-types: ["version-update:semver-major"]
+      - dependency-name: "@types/react"
+        update-types: ["version-update:semver-major"]
+      - dependency-name: "@types/react-dom"
+        update-types: ["version-update:semver-major"]
+
     groups:
       strapi:
         patterns:
