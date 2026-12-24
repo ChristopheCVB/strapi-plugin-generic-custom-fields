@@ -1,5 +1,20 @@
 # Changelog
 
+## [2.1.2](https://github.com/ChristopheCVB/strapi-plugin-generic-custom-fields/compare/v2.1.1...v2.1.2) (2026-12-24)
+
+
+### Bug Fixes
+
+* **ci:** use mise for npm releases ([#310](https://github.com/ChristopheCVB/strapi-plugin-generic-custom-fields/issues/310)) ([f7e7902](https://github.com/ChristopheCVB/strapi-plugin-generic-custom-fields/commit/f7e7902365b2d0378103a71d7582d646160c689f))
+* **deps:** bump @iconify/json from 2.2.566 to 2.2.567 in the internal group ([#302](https://github.com/ChristopheCVB/strapi-plugin-generic-custom-fields/issues/302)) ([26a5b97](https://github.com/ChristopheCVB/strapi-plugin-generic-custom-fields/commit/26a5b97808d677a53abe106395a6912a8c371b77))
+* **deps:** bump @iconify/json from 2.2.567 to 2.2.569 in the internal group ([#307](https://github.com/ChristopheCVB/strapi-plugin-generic-custom-fields/issues/307)) ([b7aaaff](https://github.com/ChristopheCVB/strapi-plugin-generic-custom-fields/commit/b7aaaff2a4b2a2064419740f303da087dd0aa1e5))
+* **deps:** bump @iconify/json from 2.2.569 to 2.2.570 in the internal group ([#311](https://github.com/ChristopheCVB/strapi-plugin-generic-custom-fields/issues/311)) ([5fa0c6d](https://github.com/ChristopheCVB/strapi-plugin-generic-custom-fields/commit/5fa0c6ddf7eddbc09de6e44d6be7c1392df8de0a))
+* **deps:** bump @iconify/json from 2.2.570 to 2.2.571 in the internal group ([#317](https://github.com/ChristopheCVB/strapi-plugin-generic-custom-fields/issues/317)) ([9bbed82](https://github.com/ChristopheCVB/strapi-plugin-generic-custom-fields/commit/9bbed827153d2f6c40145eeb2c2b2a10362b3049))
+* **deps:** bump the internal group across 1 directory with 3 updates ([#297](https://github.com/ChristopheCVB/strapi-plugin-generic-custom-fields/issues/297)) ([3e74a81](https://github.com/ChristopheCVB/strapi-plugin-generic-custom-fields/commit/3e74a81cde19a0c31d1ae89e659ead93bfba36a0))
+* **deps:** bump the strapi group across 1 directory with 2 updates ([#314](https://github.com/ChristopheCVB/strapi-plugin-generic-custom-fields/issues/314)) ([8cff061](https://github.com/ChristopheCVB/strapi-plugin-generic-custom-fields/commit/8cff06165adcc4008ab221834a84308be7ec8b25))
+* **deps:** bump the strapi group across 1 directory with 5 updates ([#309](https://github.com/ChristopheCVB/strapi-plugin-generic-custom-fields/issues/309)) ([f9cc205](https://github.com/ChristopheCVB/strapi-plugin-generic-custom-fields/commit/f9cc205bb2f5f612e1e57d72221823fc52a0cf62))
+* **deps:** bump the strapi group across 1 directory with 6 updates ([#298](https://github.com/ChristopheCVB/strapi-plugin-generic-custom-fields/issues/298)) ([4692e39](https://github.com/ChristopheCVB/strapi-plugin-generic-custom-fields/commit/4692e394c37fbe2d141f7e3d4447b3311cf5294e))
+
 ## [2.1.1](https://github.com/ChristopheCVB/strapi-plugin-generic-custom-fields/compare/v2.1.0...v2.1.1) (2026-11-16)
 
 
