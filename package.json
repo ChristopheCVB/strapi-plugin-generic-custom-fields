@@ -75,8 +75,8 @@
     "typecheck:playground": "pnpm --dir playground typecheck"
   },
   "dependencies": {
-    "@strapi/design-system": "2.6.0",
-    "@strapi/icons": "2.6.0",
+    "@strapi/design-system": "2.7.0",
+    "@strapi/icons": "2.7.0",
     "@uidotdev/usehooks": "^2.4.1",
     "slugify": "^1.6.9",
     "zod": "^4.6.7"
