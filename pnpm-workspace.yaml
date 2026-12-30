@@ -1,6 +1,14 @@
 packages:
   - playground
 
+catalog:
+  '@strapi/strapi': 5.68.0
+  '@strapi/typescript-utils': 5.68.0
+  '@types/node': 22.20.8
+  '@types/react': 18.3.2
+  '@types/react-dom': 18.3.0
+  typescript: 5.9.3
+
 allowBuilds:
   '@swc/core': true
   core-js-pure: true
